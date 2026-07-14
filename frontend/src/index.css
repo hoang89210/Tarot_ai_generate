@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --gold: #d4a843;
+  --gold-light: #f0d68a;
+  --card-width: 280px;
+  --card-height: 420px;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.card-shadow {
+  box-shadow: 0 0 30px rgba(212, 168, 67, 0.15);
+}
+
+.gold-text {
+  color: var(--gold);
+}
+
+.glow-border {
+  border-color: var(--gold);
+  box-shadow: 0 0 15px rgba(212, 168, 67, 0.3);
+}

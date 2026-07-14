@@ -1,0 +1,222 @@
+[
+  {
+    "id": 0,
+    "name": "The Fool",
+    "number": 0,
+    "upright": "New beginnings, innocence, spontaneity, free spirit",
+    "reversed": "Recklessness, risk-taking, naivety, foolishness",
+    "base_prompt": "A young figure in colorful clothes stands at the edge of a cliff, holding a white rose in one hand and a small bundle on a stick over their shoulder, a small white dog barks at their feet, bright sky",
+    "element": "air",
+    "keywords": ["beginnings", "innocence", "adventure"]
+  },
+  {
+    "id": 1,
+    "name": "The Magician",
+    "number": 1,
+    "upright": "Willpower, desire, resourcefulness, skill",
+    "reversed": "Manipulation, poor planning, untapped talents",
+    "base_prompt": "A figure stands before a table with four suit symbols (wand, cup, sword, pentacle), one hand points to the sky and the other to the ground, above their head is an infinity symbol, surrounded by flowers",
+    "element": "air",
+    "keywords": ["power", "skill", "manifestation"]
+  },
+  {
+    "id": 2,
+    "name": "The High Priestess",
+    "number": 2,
+    "upright": "Intuition, sacred knowledge, divine feminine, mystery",
+    "reversed": "Secrets withdrawn, lack of intuition, isolation",
+    "base_prompt": "A solemn woman sits between two pillars (black and white), wearing a blue robe and a crown with a crescent moon, holding a scroll, a veil behind her with pomegranates",
+    "element": "water",
+    "keywords": ["intuition", "mystery", "inner knowledge"]
+  },
+  {
+    "id": 3,
+    "name": "The Empress",
+    "number": 3,
+    "upright": "Femininity, beauty, nature, abundance, nurturing",
+    "reversed": "Creative block, emptiness, neglect, dependence",
+    "base_prompt": "A regal woman sits on a throne in a lush forest, wearing a crown of stars, surrounded by wheat fields and flowing water, a heart-shaped shield beside her",
+    "element": "earth",
+    "keywords": ["abundance", "nurturing", "nature"]
+  },
+  {
+    "id": 4,
+    "name": "The Emperor",
+    "number": 4,
+    "upright": "Authority, structure, stability, protection",
+    "reversed": "Tyranny, rigidity, excess control, lack of discipline",
+    "base_prompt": "A stern bearded man sits on a stone throne decorated with rams' heads, wearing armor and a crown, holding a scepter and an orb, barren mountains behind him",
+    "element": "fire",
+    "keywords": ["authority", "order", "structure"]
+  },
+  {
+    "id": 5,
+    "name": "The Hierophant",
+    "number": 5,
+    "upright": "Tradition, spiritual guidance, conformity, education",
+    "reversed": "Rebellion, unconventionality, new approaches",
+    "base_prompt": "A religious figure sits between two pillars, wearing a triple crown and a red robe, holding a staff with three crosses, two robed followers kneel before him",
+    "element": "earth",
+    "keywords": ["tradition", "wisdom", "conformity"]
+  },
+  {
+    "id": 6,
+    "name": "The Lovers",
+    "number": 6,
+    "upright": "Love, harmony, relationships, values alignment",
+    "reversed": "Imbalance, disharmony, misalignment of values",
+    "base_prompt": "A man and a woman stand naked beneath a giant angel, behind the woman is the Tree of Knowledge and behind the man is the Tree of Life, a serpent coils below",
+    "element": "air",
+    "keywords": ["love", "choices", "union"]
+  },
+  {
+    "id": 7,
+    "name": "The Chariot",
+    "number": 7,
+    "upright": "Control, willpower, victory, determination",
+    "reversed": "Lack of control, aggression, defeat, no direction",
+    "base_prompt": "A warrior in armor stands in a chariot pulled by two sphinxes (one black, one white), wearing a crown with stars, holding a wand, city walls behind",
+    "element": "water",
+    "keywords": ["victory", "willpower", "determination"]
+  },
+  {
+    "id": 8,
+    "name": "Strength",
+    "number": 8,
+    "upright": "Courage, inner strength, bravery, compassion",
+    "reversed": "Self-doubt, weakness, insecurity, low energy",
+    "base_prompt": "A woman in a white robe gently closes the jaws of a large lion, an infinity symbol floats above her head, lush green hills and blue sky behind",
+    "element": "fire",
+    "keywords": ["courage", "inner strength", "patience"]
+  },
+  {
+    "id": 9,
+    "name": "The Hermit",
+    "number": 9,
+    "upright": "Soul-searching, introspection, solitude, inner guidance",
+    "reversed": "Isolation, loneliness, withdrawal, lost way",
+    "base_prompt": "An old bearded man in a grey robe stands on a snowy mountain peak, holding a lantern with a star inside, leaning on a wooden staff",
+    "element": "earth",
+    "keywords": ["wisdom", "introspection", "solitude"]
+  },
+  {
+    "id": 10,
+    "name": "Wheel of Fortune",
+    "number": 10,
+    "upright": "Change, cycles, fate, destiny, luck",
+    "reversed": "Bad luck, resistance to change, broken cycles",
+    "base_prompt": "A large golden wheel inscribed with letters, at the top is a winged sphinx, on the left is a serpent going down, on the right is a jackal-headed figure rising, clouds all around",
+    "element": "fire",
+    "keywords": ["change", "cycles", "destiny"]
+  },
+  {
+    "id": 11,
+    "name": "Justice",
+    "number": 11,
+    "upright": "Fairness, truth, law, cause and effect",
+    "reversed": "Dishonesty, injustice, unfairness, lack of accountability",
+    "base_prompt": "A crowned woman sits on a throne holding a sword in one hand and balanced scales in the other, wearing a red robe, two pillars behind her",
+    "element": "air",
+    "keywords": ["justice", "truth", "balance"]
+  },
+  {
+    "id": 12,
+    "name": "The Hanged Man",
+    "number": 12,
+    "upright": "Pause, surrender, new perspectives, letting go",
+    "reversed": "Delays, resistance, stalling, indecision",
+    "base_prompt": "A man hangs upside down from a wooden cross-shaped trellis by one foot, his hands tied behind his back, a glowing halo around his head, expression serene",
+    "element": "water",
+    "keywords": ["surrender", "pause", "perspective"]
+  },
+  {
+    "id": 13,
+    "name": "Death",
+    "number": 13,
+    "upright": "Endings, transformation, transition, rebirth",
+    "reversed": "Resistance to change, stagnation, decay",
+    "base_prompt": "A skeletal figure in black armor rides a pale horse, a bishop lies dead before the horse, a child and a maiden kneel, a tower in the distance under a dark sky",
+    "element": "water",
+    "keywords": ["transformation", "endings", "rebirth"]
+  },
+  {
+    "id": 14,
+    "name": "Temperance",
+    "number": 14,
+    "upright": "Balance, moderation, patience, finding meaning",
+    "reversed": "Imbalance, excess, lack of harmony, hastiness",
+    "base_prompt": "A winged angel with a glowing crown stands with one foot in water and one on land, pours liquid between two cups, a path leading to distant mountains",
+    "element": "fire",
+    "keywords": ["balance", "moderation", "patience"]
+  },
+  {
+    "id": 15,
+    "name": "The Devil",
+    "number": 15,
+    "upright": "Shadow self, materialism, attachment, bondage",
+    "reversed": "Release, freedom, reclaiming power, detachment",
+    "base_prompt": "A horned demon with bat wings sits on a throne, a chained naked man and woman stand before him with small tails, a flaming torch held high",
+    "element": "earth",
+    "keywords": ["shadow", "addiction", "materialism"]
+  },
+  {
+    "id": 16,
+    "name": "The Tower",
+    "number": 16,
+    "upright": "Sudden upheaval, chaos, revelation, awakening",
+    "reversed": "Avoidance of disaster, fear of change, delayed destruction",
+    "base_prompt": "A tall stone tower on a rocky mountain is struck by lightning, flames burst from windows, two figures fall headfirst from the tower into the abyss",
+    "element": "fire",
+    "keywords": ["upheaval", "revelation", "awakening"]
+  },
+  {
+    "id": 17,
+    "name": "The Star",
+    "number": 17,
+    "upright": "Hope, inspiration, serenity, purpose, renewal",
+    "reversed": "Hopelessness, despair, lack of faith, disconnection",
+    "base_prompt": "A kneeling naked woman by a pool pours water from two jugs, one into the pool and one onto the land, above her shines a large central star surrounded by seven smaller stars, birds perch in a tree",
+    "element": "air",
+    "keywords": ["hope", "inspiration", "renewal"]
+  },
+  {
+    "id": 18,
+    "name": "The Moon",
+    "number": 18,
+    "upright": "Illusion, fear, anxiety, subconscious, intuition",
+    "reversed": "Release of fear, clarity, repressed emotions surfacing",
+    "base_prompt": "A full moon with a face shines between two towers, a crayfish crawls from a pond, a wolf and a dog howl at the moon, a winding path disappearing into the distance",
+    "element": "water",
+    "keywords": ["illusion", "fear", "subconscious"]
+  },
+  {
+    "id": 19,
+    "name": "The Sun",
+    "number": 19,
+    "upright": "Joy, success, celebration, vitality, positivity",
+    "reversed": "Temporary sadness, diminished enthusiasm, blocked joy",
+    "base_prompt": "A large radiant sun shines over a stone wall, a naked child rides a white horse and waves a red banner, sunflowers bloom all around",
+    "element": "fire",
+    "keywords": ["joy", "success", "vitality"]
+  },
+  {
+    "id": 20,
+    "name": "Judgement",
+    "number": 20,
+    "upright": "Reflection, reckoning, inner calling, absolution",
+    "reversed": "Self-doubt, refusal of self-evaluation, guilt",
+    "base_prompt": "An angel in the clouds blows a golden trumpet with a banner, coffins float on a turbulent sea, naked figures rise from the coffins with arms raised in awe",
+    "element": "fire",
+    "keywords": ["judgment", "rebirth", "inner calling"]
+  },
+  {
+    "id": 21,
+    "name": "The World",
+    "number": 21,
+    "upright": "Completion, fulfillment, accomplishment, travel",
+    "reversed": "Incompletion, delays, stagnation, lack of closure",
+    "base_prompt": "A naked woman floats within a large laurel wreath, holding two wands, surrounded by the four living creatures (angel, eagle, ox, lion) at the four corners, a blue cosmic background",
+    "element": "earth",
+    "keywords": ["completion", "wholeness", "accomplishment"]
+  }
+]
